@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Color Match Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-card">
+    <h1>🎨 Color Match Game</h1>
+    <p class="subtitle">Choose the button that matches the color name.</p>
+
+    <p id="color-name" class="color-name">BLUE</p>
+
+    <div class="buttons">
+      <button class="color-btn" data-color="red">Red</button>
+      <button class="color-btn" data-color="blue">Blue</button>
+      <button class="color-btn" data-color="green">Green</button>
+      <button class="color-btn" data-color="yellow">Yellow</button>
+    </div>
+
+    <p id="message" aria-live="polite">Pick a color to start!</p>
+    <p class="score">Score: <span id="score">0</span></p>
+    <button id="new-round" class="new-round">New Round</button>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
